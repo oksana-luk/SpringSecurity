@@ -1,0 +1,40 @@
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/testdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    show-sql: true
+    hibernate:
+      ddl-auto: none
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  docker:
+    compose:
+      enabled: false
+  security:
+    user:
+      name: oksana
+      password: geheim
+  application:
+    name: demo
+  server:
+    port: 8080
+  sql:
+    init:
+      mode: always
+  app:
+    JwtSecret: myJwtKey56782155289542174545786542445sdfdfslklkxdfrjkiukjxcdgjik451sdssssss
+    JwtExpirationMs : 1000000000000000
+logging:
+  level:
+    org.springframework: DEBUG
+    org.springframework.security: DEBUG
+    org.hibernate.SQL: DEBUG
+    com.example.demo: DEBUG
+  
+
